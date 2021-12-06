@@ -20,4 +20,4 @@ This is used in conjunction with a specific `thingClass`, and will cause the pla
 </ThingDef>
 ```
 
-With `<thingClass>ESCP_RaceTools.PlantBuildingPod</thingClass>` being found in the `abstract` `ESCP_BuildingPodBase` `ThingDef`.
+With `<thingClass>ESCP_RaceTools.PlantBuildingPod</thingClass>` being found in the abstract `ESCP_BuildingPodBase` `ThingDef`.
