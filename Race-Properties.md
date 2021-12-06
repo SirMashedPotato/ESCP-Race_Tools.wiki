@@ -13,7 +13,7 @@ public bool heatburnResistant = false;    //prevents any actual damage from the 
 public HediffDef heatstrokeDef;
 ```
 
-And in the ThingDef
+And in the ThingDef, taken from `ESCP_FalmerRace`.
 
 ```xml
 <modExtensions>
