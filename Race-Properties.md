@@ -13,6 +13,8 @@ public bool heatburnResistant = false;    //prevents any actual damage from the 
 public HediffDef heatstrokeDef;
 ```
 
+`completeHypothermiaResistance` and `completeHeatstrokeResistance` will simply skip the pawn entirely.
+
 And in the ThingDef, taken from `ESCP_FalmerRace`.
 
 ```xml
