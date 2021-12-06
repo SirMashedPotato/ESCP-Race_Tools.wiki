@@ -45,4 +45,12 @@ And in xml
 </modExtensions>
 ```
 
-When a pawn with this mod extension is created, they will spawn in some of the specified `pawnKinds`, selected randomly until either `maxNumberOfPawns` or `maxTotalCombatPower` has been reached.
+When a pawn with this mod extension is created, they will spawn in some of the specified `pawnKinds`, selected randomly until either `maxNumberOfPawns` or `maxTotalCombatPower` has been reached. The pawns will be given the faction, lord, and duty of the master.
+
+`bond` will bond the animal to the master. This is nice to keep enabled as it can cause a mental break when either one of the pawns dies.
+
+`hediffToAdd` will add the specified `hediff` to the spawned pawns, and `hediffToAddSeverity` will set the initial severity of the `hediff`.
+
+**ESCP_BeastMasterTraining**
+
+This is a `hediff` given to any pawns spawned through this comp. It simply provides a way for the player to easily find a pawns master.
