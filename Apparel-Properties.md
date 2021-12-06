@@ -12,7 +12,20 @@ public List<string> negatedThoughts;
 This sets apparel that is also required to be worn in order to protect against the thought/s.
 
 `requiredItems`
-This sets the number of the specified items that need to be worn, to protect against the thought/s. Leaving it as -1 will require all specified apparel.
+This sets the number of the specified items that need to be worn, to protect against the thought/s. Leaving it as -1 will require all specified apparel. Note that this will include the apparel def the mod extension is added to. 
 
 `negatedThoughts`
 Simply a list of the thoughts that are negated. As it's a list of strings you can include thought def names from other mods without any issues.
+
+```xml
+<modExtensions>
+   <li Class="ESCP_RaceTools.ApparelProperties">
+      <linkedApparel>
+         <li>MorrowRim_BonemoldGahJulan_Helmet</li>
+      </linkedApparel>
+      <negatedThoughts>
+         <li>MorrowRim_ashCovered</li>
+      </negatedThoughts>
+   </li>
+</modExtensions>
+```
