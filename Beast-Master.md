@@ -5,12 +5,10 @@ For this to work, the `raceDef` of the pawn kind requires the `ESCP_RaceTools.Co
 **The comp (ThingDef)**
 
 ```xml
-<modExtensions>
-   <comps>
-      <li Class="ESCP_RaceTools.CompProperties_BeastMasterInit">
-      </li>
-   </comps>
-</modExtensions>
+<comps>
+   <li Class="ESCP_RaceTools.CompProperties_BeastMasterInit">
+   </li>
+</comps>
 ```
 Literally just add that.
 
