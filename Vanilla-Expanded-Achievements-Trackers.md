@@ -164,3 +164,24 @@ A pawn joined tracker that utilises a list, allowing you to define multiple pawn
    <points>25</points>
 </AchievementsExpanded.AchievementDef>
 ```
+
+***
+
+**Mashed_VanillaAchievementsExpanded.ResearchTracker_WithTab**
+
+A research tracker that is given a `researchTabDef`, and will only complete when all the research on that tab has been completed.
+
+```xml
+<AchievementsExpanded.AchievementDef>
+   <defName>MorrowRim_AchievementTelvanni_ResearchArchmagister</defName>
+   <label>Archmagister Researcher</label>
+   <description>Complete all Telvanni research</description>
+   <bgtexPath>Achievements/MorrowRim_AchievementBackgroundTelvanni</bgtexPath>
+   <tab>Telvanni_AchievementsTab</tab>
+   <tracker Class="Mashed_VanillaAchievementsExpanded.ResearchTracker_WithTab">
+      <researchTabDef>Telvanni_Tab</researchTabDef>
+   </tracker>
+   <texPath>Achievements/MorrowRim_AchievementTelvanni_ResearchArchmagister</texPath>
+   <points>75</points>
+</AchievementsExpanded.AchievementDef>
+```
