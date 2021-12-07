@@ -39,7 +39,7 @@ public bool onlyCoastal = false;
 public bool onlyLakeside = false;
 public bool onlyRiver = false;
 public bool onlyRoad = false;
-
+//ignores biome selection weight
 public bool IgnoreBiomeSelectionWeight = true;
 ```
 
