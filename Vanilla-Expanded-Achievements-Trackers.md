@@ -1,0 +1,51 @@
+**Mashed_VanillaAchievementsExpanded.BuildingTracker_WithDefList**
+
+A building tracker that utilises a def list, allowing anything specified within `defList` to count towards the count.
+
+```xml
+<AchievementsExpanded.AchievementDef>
+   <defName>ESCP_AchievementDunmer_AshPit</defName>
+   <label>Not For Playing In</label>
+   <description>Build any Ash Burial Pit</description>
+   <bgtexPath>Achievements/ESCP_AchievementBackgroundDunmer</bgtexPath>
+   <tab>ESCP_AchievementsTab</tab>
+   <tracker Class="Mashed_VanillaAchievementsExpanded.BuildingTracker_WithDefList">
+      <defList>
+         <li>ESCP_AshBurialPit</li>
+         <li>ESCP_AshBurialPit_Round</li>
+         <li>ESCP_AshBurialPit_Small</li>
+      </defList>
+      <count>1</count>
+   </tracker>
+   <texPath>Achievements/ESCP_AchievementDunmer_AshPit</texPath>
+   <points>5</points>
+</AchievementsExpanded.AchievementDef>
+```
+
+***
+
+**Mashed_VanillaAchievementsExpanded.HediffTracker_WithDefList**
+
+A hedifftracker that utilises a def list, allowing anything specified within `defList` to count towards the count.
+
+```xml
+<AchievementsExpanded.AchievementDef>
+   <defName>ESCP_AchievementDunmer_AncestorKnowledgeMaster</defName>
+   <label>Passing on, and then Passing on Knowledge</label>
+   <description>Have pawns gain ancestral knowledge a total of 25 times</description>
+   <bgtexPath>Achievements/ESCP_AchievementBackgroundDunmer</bgtexPath>
+   <tab>ESCP_AchievementsTab</tab>
+   <tracker Class="Mashed_VanillaAchievementsExpanded.HediffTracker_WithDefList">
+      <defList>
+         <li>ESCP_DunmerAncestralHealing</li>
+         <li>ESCP_DunmerAncestralGuidance</li>
+         <li>ESCP_DunmerAncestralProtection</li>
+         <li>ESCP_DunmerAncestralSight</li>
+         <li>ESCP_DunmerAncestralWisdom</li>
+      </defList>
+      <count>25</count>
+   </tracker>
+   <texPath>Achievements/ESCP_AchievementDunmer_AncestorKnowledgeMaster</texPath>
+   <points>10</points>
+</AchievementsExpanded.AchievementDef>
+```
