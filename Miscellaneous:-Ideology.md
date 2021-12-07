@@ -11,3 +11,13 @@ This lets you create ideo roles that can only be given to specific races.
     </races>
  </li>
 ```
+
+**RoleRequirement_PsychicSensitivity**
+
+This lets you create ideo roles that can only be given to pawns that have a high enough psychic sensitivity.
+
+```xml
+<li Class="ESCP_RaceTools.RoleRequirement_PsychicSensitivity">
+    <sensitivity>1.5</sensitivity>
+ </li>
+```
