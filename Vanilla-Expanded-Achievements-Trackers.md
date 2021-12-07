@@ -106,9 +106,17 @@ An item craft tracker that utilises a thing category, allowing anything that is 
 
 ***
 
-**Mashed_VanillaAchievementsExpanded.ItemCraftTracker_WithThingCategory**
+**Mashed_VanillaAchievementsExpanded.PawnNamedTracker**
 
-A pawn joined tracker that utilises a list, only counting pawns that join if they have a specified name, and are of a specified race.
+A pawn joined tracker that only counts pawns that join if they have a specified name, and are of a specified race. Any null values will simply be ignored.
+
+```c#
+public ThingDef key = null;
+public int value = 1;
+public string firstName = null;
+public string lastName = null;
+public string nickName = null;
+```
 
 ```xml
 <AchievementsExpanded.AchievementDef>
@@ -124,7 +132,16 @@ A pawn joined tracker that utilises a list, only counting pawns that join if the
    <texPath>Achievements/ESCP_AchievementImperialNamedSeptim</texPath>
    <points>25</points>
 </AchievementsExpanded.AchievementDef>
+```
 
+***
+
+**Mashed_VanillaAchievementsExpanded.PawnNamedTracker_WithList**
+
+A pawn joined tracker that utilises a list, allowing you to define multiple pawns that are required. Each list item can also have `value` (defaulting to 1), allowing you to create an achievement that requires, for example, 3 pawns with the last name Septim.
+
+
+```xml
 <AchievementsExpanded.AchievementDef>
    <defName>ESCP_AchievementImperialBloodmoonRivals</defName>
    <label>Raven Rock Rivals</label>
