@@ -138,8 +138,7 @@ public string nickName = null;
 
 **Mashed_VanillaAchievementsExpanded.PawnNamedTracker_WithList**
 
-A pawn joined tracker that utilises a list, allowing you to define multiple pawns that are required. Each list item can also have `value` (defaulting to 1), allowing you to create an achievement that requires, for example, 3 pawns with the last name Septim.
-
+A pawn joined tracker that utilises a list, allowing you to define multiple pawns that are required.
 
 ```xml
 <AchievementsExpanded.AchievementDef>
