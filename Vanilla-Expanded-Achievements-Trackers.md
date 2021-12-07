@@ -54,7 +54,7 @@ A hediff tracker that utilises a def list, allowing anything specified within `d
 
 **Mashed_VanillaAchievementsExpanded.ItemCraftTracker_WithDefList**
 
-An item tracker that utilises a def list, allowing anything specified within `defList` to count towards the count.
+An item craft tracker that utilises a def list, allowing anything specified within `defList` to count towards the count.
 
 ```xml
 <AchievementsExpanded.AchievementDef>
@@ -85,7 +85,7 @@ An item tracker that utilises a def list, allowing anything specified within `de
 
 **Mashed_VanillaAchievementsExpanded.ItemCraftTracker_WithThingCategory**
 
-A item tracker that utilises a thing category, allowing anything that is part of the category to count towards the count.
+An item craft tracker that utilises a thing category, allowing anything that is part of the category to count towards the count.
 
 ```xml
 <AchievementsExpanded.AchievementDef>
@@ -101,5 +101,49 @@ A item tracker that utilises a thing category, allowing anything that is part of
    </tracker>
    <texPath>Achievements/MorrowRim_AchievementTelvanni_LegendaryElixir</texPath>
    <points>10</points>
+</AchievementsExpanded.AchievementDef>
+```
+
+***
+
+**Mashed_VanillaAchievementsExpanded.ItemCraftTracker_WithThingCategory**
+
+A pawn joined tracker that utilises a list, only counting pawns that join if they have a specified name, and are of a specified race.
+
+```xml
+<AchievementsExpanded.AchievementDef>
+   <defName>ESCP_AchievementImperialNamedSeptim</defName>
+   <label>One of a Dynasty</label>
+   <description>Recruit a member of the Septim Dynasty</description>
+   <bgtexPath>Achievements/ESCP_AchievementBackgroundImperial</bgtexPath>
+   <tab>ESCP_AchievementsTab</tab>
+      <tracker Class="Mashed_VanillaAchievementsExpanded.PawnNamedTracker">
+      <key>ESCP_ImperialRace</key>
+      <lastName>Septim</lastName>
+   </tracker>
+   <texPath>Achievements/ESCP_AchievementImperialNamedSeptim</texPath>
+   <points>25</points>
+</AchievementsExpanded.AchievementDef>
+
+<AchievementsExpanded.AchievementDef>
+   <defName>ESCP_AchievementImperialBloodmoonRivals</defName>
+   <label>Raven Rock Rivals</label>
+   <description>Have an Imperial called Falco and an Imperial called Carnius in your colony</description>
+   <bgtexPath>Achievements/ESCP_AchievementBackgroundImperial</bgtexPath>
+   <tab>ESCP_AchievementsTab</tab>
+   <tracker Class="Mashed_VanillaAchievementsExpanded.PawnNamedTracker_WithList">
+      <namesList>
+         <li>
+            <key>ESCP_ImperialRace</key>
+            <firstName>Carnius</firstName>
+         </li>
+         <li>
+            <key>ESCP_ImperialRace</key>
+            <firstName>Falco</firstName>
+         </li>
+      </namesList>
+   </tracker>
+   <texPath>Achievements/ESCP_AchievementImperialBloodmoonRivals</texPath>
+   <points>25</points>
 </AchievementsExpanded.AchievementDef>
 ```
