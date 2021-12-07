@@ -23,3 +23,21 @@ This is a comp that simply adds a gizmo, which will destroy the current thing an
 </comps>
 ```
 
+**HediffGiver_OnCreation**
+
+A hediff giver class that will give the pawn a hediff when created.
+
+```xml
+<HediffGiverSetDef>
+   <defName>ESCP_Khajiit</defName>
+      <hediffGivers>
+         <li Class = "ESCP_RaceTools.HediffGiver_OnCreation">
+            <hediff>ESCP_KhajiitEye</hediff>
+            <partsToAffect>
+               <li>Eye</li>
+            </partsToAffect>
+         <countToAffect>2</countToAffect>
+      </li>
+   </hediffGivers>
+</HediffGiverSetDef>
+```
