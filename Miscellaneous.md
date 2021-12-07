@@ -1,4 +1,3 @@
-
 **CompProperties_BeserkerRage**
 
 While mostly the same as the version in MorrowRim, this version does have additional, and slightly modified, functionality
