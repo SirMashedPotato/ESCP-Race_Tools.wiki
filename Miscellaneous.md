@@ -2,8 +2,12 @@
 **CompProperties_BeserkerRage**
 
 While mostly the same as the version in MorrowRim, this version does have additional, and slightly modified, functionality
+```c#
+public SkillDef manualSkill;	//defaults to melee if left null
+public int manualSkillLevel = 13;
+```
 
-[https://github.com/SirMashedPotato/MorrowRim/wiki/Making-use-of:-CompProperties_BeserkerRage](Original documentation here)
+This will create a gizmo once the required skill level has been reached, allowing you to manually trigger the beserk rage. The other change is that the checks only occur when the pawn takes damage
 
 **CompProperties_TurnToThing**
 
