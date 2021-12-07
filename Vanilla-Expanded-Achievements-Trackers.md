@@ -26,7 +26,7 @@ A building tracker that utilises a def list, allowing anything specified within 
 
 **Mashed_VanillaAchievementsExpanded.HediffTracker_WithDefList**
 
-A hedifftracker that utilises a def list, allowing anything specified within `defList` to count towards the count.
+A hediff tracker that utilises a def list, allowing anything specified within `defList` to count towards the count.
 
 ```xml
 <AchievementsExpanded.AchievementDef>
@@ -47,5 +47,34 @@ A hedifftracker that utilises a def list, allowing anything specified within `de
    </tracker>
    <texPath>Achievements/ESCP_AchievementDunmer_AncestorKnowledgeMaster</texPath>
    <points>10</points>
+</AchievementsExpanded.AchievementDef>
+```
+
+**Mashed_VanillaAchievementsExpanded.ItemCraftTracker_WithDefList**
+
+A item tracker that utilises a def list, allowing anything specified within `defList` to count towards the count.
+
+```xml
+<AchievementsExpanded.AchievementDef>
+      <defName>MorrowRim_AchievementTelvanni_CraftAetherial</defName>
+      <label>Aetherial Crafter</label>
+      <description>Create an aetherial stave or aetherial sentinal crystal</description>
+      <bgtexPath>Achievements/MorrowRim_AchievementBackgroundTelvanni</bgtexPath>
+      <tab>Telvanni_AchievementsTab</tab>
+      <tracker Class="Mashed_VanillaAchievementsExpanded.ItemCraftTracker_WithDefList">
+      <defList>
+         <li>MorrowRim_SentinalCrystalAetherial</li>
+         <li>Telvanni_StaveAetherialBasic</li>
+         <li>Telvanni_StaveAetherialBlast</li>
+         <li>Telvanni_StaveAetherialCharged</li>
+         <li>Telvanni_StaveAetherialFocused</li>
+         <li>Telvanni_StaveAetherialPrismatic</li>
+         <li>Telvanni_StaveAetherialPulse</li>
+         <li>Telvanni_StaveAetherialRapid</li>
+      </defList>
+      <count>1</count>
+   </tracker>
+   <texPath>Achievements/MorrowRim_AchievementTelvanni_CraftAetherial</texPath>
+   <points>15</points>
 </AchievementsExpanded.AchievementDef>
 ```
