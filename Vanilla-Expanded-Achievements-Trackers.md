@@ -50,9 +50,11 @@ A hediff tracker that utilises a def list, allowing anything specified within `d
 </AchievementsExpanded.AchievementDef>
 ```
 
+***
+
 **Mashed_VanillaAchievementsExpanded.ItemCraftTracker_WithDefList**
 
-A item tracker that utilises a def list, allowing anything specified within `defList` to count towards the count.
+An item tracker that utilises a def list, allowing anything specified within `defList` to count towards the count.
 
 ```xml
 <AchievementsExpanded.AchievementDef>
@@ -76,5 +78,28 @@ A item tracker that utilises a def list, allowing anything specified within `def
    </tracker>
    <texPath>Achievements/MorrowRim_AchievementTelvanni_CraftAetherial</texPath>
    <points>15</points>
+</AchievementsExpanded.AchievementDef>
+```
+
+***
+
+**Mashed_VanillaAchievementsExpanded.ItemCraftTracker_WithThingCategory**
+
+A item tracker that utilises a thing category, allowing anything that is part of the category to count towards the count.
+
+```xml
+<AchievementsExpanded.AchievementDef>
+   <defName>MorrowRim_AchievementTelvanni_LegendaryElixir</defName>
+   <label>Legendary Elixir</label>
+   <description>Create a legendary quality elixir of any kind</description>
+   <bgtexPath>Achievements/MorrowRim_AchievementBackgroundTelvanni</bgtexPath>
+   <tab>Telvanni_AchievementsTab</tab>
+   <tracker Class="Mashed_VanillaAchievementsExpanded.ItemCraftTracker_WithThingCategory">
+      <thingCategory>MorrowRim_Elixir</thingCategory>
+      <quality>Legendary</quality>
+      <count>1</count>
+   </tracker>
+   <texPath>Achievements/MorrowRim_AchievementTelvanni_LegendaryElixir</texPath>
+   <points>10</points>
 </AchievementsExpanded.AchievementDef>
 ```
