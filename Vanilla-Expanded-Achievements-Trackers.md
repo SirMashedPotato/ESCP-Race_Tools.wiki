@@ -184,3 +184,25 @@ A research tracker that is given a `researchTabDef`, and will only complete when
    <points>75</points>
 </AchievementsExpanded.AchievementDef>
 ```
+
+***
+
+**Mashed_VanillaAchievementsExpanded.FactionDefeatTracker**
+
+A settlement defeat tracker, that tracks defeating factions. If `def` is left blank, defeating any faction will count.
+
+```xml
+<AchievementsExpanded.AchievementDef>
+      <defName>ESCP_AchievementDunmer_DefeatForgotten</defName>
+      <label>Soon to be Forgotten... Again</label>
+      <description>Defeat a Forgotten Great House faction</description>
+      <bgtexPath>Achievements/ESCP_AchievementBackgroundDunmer</bgtexPath>
+      <tab>ESCP_AchievementsTab</tab>
+      <tracker Class="Mashed_VanillaAchievementsExpanded.FactionDefeatTracker">
+         <def>ESCP_DunmerGreatHouseForgotten</def>
+         <count>1</count>
+      </tracker>
+      <texPath>Achievements/ESCP_AchievementDunmer_DefeatForgotten</texPath>
+   <points>25</points>
+</AchievementsExpanded.AchievementDef>
+```
