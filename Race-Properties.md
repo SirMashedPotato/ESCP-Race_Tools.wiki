@@ -11,6 +11,9 @@ public bool completeHeatstrokeResistance = false;
 public bool heatstrokeResistant = false;   //just enables the heatstroke switch
 public bool heatburnResistant = false;    //prevents any actual damage from the heat
 public HediffDef heatstrokeDef;
+//expectations
+public bool modifiedExpectations = false;
+public int expectationOffset = -1;
 ```
 
 `completeHypothermiaResistance` and `completeHeatstrokeResistance` will simply skip the pawn entirely.
