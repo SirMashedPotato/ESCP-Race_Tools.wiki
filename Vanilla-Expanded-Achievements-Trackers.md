@@ -206,3 +206,34 @@ A settlement defeat tracker, that tracks defeating factions. If `def` is left bl
    <points>25</points>
 </AchievementsExpanded.AchievementDef>
 ```
+
+**Mashed_VanillaAchievementsExpanded.KillTracker_WithList**
+
+A kill tracker, that uses a def list. You can use either `raceDefList` or `kindDefList`.
+
+```xml
+<AchievementsExpanded.AchievementDef>
+   <defName>ESCP_AchievementSpriggan_KillFirst</defName>
+   <label>Anger the Forest</label>
+   <description>Kill your first spriggan of any kind</description>
+   <bgtexPath>Achievements/ESCP_AchievementBackground</bgtexPath>
+   <tab>ESCP_AchievementsTab</tab>
+   <tracker Class="Mashed_VanillaAchievementsExpanded.KillTracker_WithList">
+      <raceDefList>
+         <li>ESCP_Spriggan</li>
+         <li>ESCP_Spriggan_Anima</li>
+         <li>ESCP_Spriggan_Bog</li>
+         <li>ESCP_Spriggan_Burnt</li>
+         <li>ESCP_Spriggan_EarthMother</li>
+         <li>ESCP_Spriggan_Matron</li>
+         <li>ESCP_Spriggan_Parasol</li>
+         <li>ESCP_Spriggan_Thorni</li>
+         <li>ESCP_Spriggan_Tundra</li>
+      </raceDefList>
+      <count>1</count>
+   </tracker>
+
+   <texPath>Achievements/ESCP_AchievementSpriggan_KillFirst</texPath>
+   <points>10</points>
+</AchievementsExpanded.AchievementDef>
+```
