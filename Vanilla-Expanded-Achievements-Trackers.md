@@ -207,6 +207,8 @@ A settlement defeat tracker, that tracks defeating factions. If `def` is left bl
 </AchievementsExpanded.AchievementDef>
 ```
 
+***
+
 **Mashed_VanillaAchievementsExpanded.KillTracker_WithList**
 
 A kill tracker, that uses a def list. You can use either `raceDefList` or `kindDefList`.
