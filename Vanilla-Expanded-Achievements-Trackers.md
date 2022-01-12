@@ -277,7 +277,7 @@ A kill tracker, that uses a def list. You can use either `raceDefList` or `kindD
 
 **Mashed_VanillaAchievementsExpanded.PawnHediffTracker**
 
-A recruitment tracker that checks for a specific hediff, and optionally severity.
+A pawn joined tracker that checks for a specific hediff, and optionally severity.
 
 ```xml
 <AchievementsExpanded.AchievementDef>
