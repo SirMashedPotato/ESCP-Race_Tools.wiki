@@ -17,7 +17,7 @@ You will need to override the pawns backstory, as shown below. The included gene
          <li MayRequire="SirMashedPotato.MorrowRim.Trolls">MorrowRim_TrollForest</li>
       </pawnKinds>
       <bond>true</bond>
-</li>
+   </li>
 </modExtensions>
    backstoryFiltersOverride>
       <li>
