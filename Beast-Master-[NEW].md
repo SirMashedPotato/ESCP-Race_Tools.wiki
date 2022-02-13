@@ -1,4 +1,4 @@
-A modified version of the old beast master code, likely offering comparatively better performance, though at the cost of requiring Humanoid Alien Races.
+A modified version of the old beast master code, likely offering comparatively better performance, though at the cost of requiring Humanoid Alien Races. Specific details are gone over in the [OLD] page.
 
 The race def no longer requires `ESCP_RaceTools.CompProperties_BeastMasterInit`, so best to remove it if updating, as you'll likely end up with double spawns from besat master pawns.
 
