@@ -4,6 +4,8 @@ The race def no longer requires `ESCP_RaceTools.CompProperties_BeastMasterInit`,
 
 Instead, the functionality has been moved to the HAR backstory def, which forces the beast master hediff, which spawns in the pawns. Note that the mod extension is still required.
 
+You will need to override the pawns backstory, as shown below. The included generic backstory can be used, or you can create new ones.
+
 ```xml
 <modExtensions>
    <li Class="ESCP_RaceTools.BeastMaster">
@@ -25,6 +27,8 @@ Instead, the functionality has been moved to the HAR backstory def, which forces
       </li>
 </backstoryFiltersOverride>
 ```
+
+If you wish to use your won backstories, you will either need to inherit from `ESCP_BeastmasterBackstoryBase`, or implement the below `forcedHediffs` field, including the forced `ESCP_HiddenBeastMaster` hediff.
 
 ```xml
 <AlienRace.BackstoryDef Name="ESCP_BeastmasterBackstoryBase" Abstract="True">
